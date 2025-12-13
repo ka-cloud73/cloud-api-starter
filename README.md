@@ -5,11 +5,17 @@
 ##Run
 
 ´´´bash
+------------------------------------
 python3 -m venv .venv
+
 source .venv/bin/activate
+
 python -m pip install -U pip
+
 python -m pip install fastapi uvicorn[standard]
+
 uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
+------------------------------------
 
 Endpoints
 
